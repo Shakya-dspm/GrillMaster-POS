@@ -2,6 +2,8 @@
 
 GrillMaster POS is a responsive, browser-based point-of-sale interface for a restaurant or grill outlet. It supports order entry, customer and product management, inventory tracking, employees, sales reports, role-based access, and an 18% configurable tax model.
 
+**[Live demo](https://shakya-dspm.github.io/GrillMaster-POS)**
+
 This is a front-end coursework prototype. Business data and authentication are stored in the browser's `localStorage`; it is not a production accounting or security system.
 
 ## Features
